@@ -1,10 +1,14 @@
+use rand::Rng;
 use std::io;
+// writing the secret guess
 
 fn main() {
     println!("Guess the number ! ");
-    println!("Please input guess ");
+    let secret_number = rand::thread_rng().gen_range(1..=100);
+    println!("The secret_number is {secret_number}");
+    println!("Please input your guess . ");
 
-    let mut guess = String::new();
+    let mut guess = String::new(); // mutable
     io::stdin()
         .read_line(&mut guess)
         .expect("Fail to read line ");
