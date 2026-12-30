@@ -13,4 +13,11 @@ fn main() {
         println!("The value of x in the inner scope is: {x}");
     }
     println!("The value of x is {x}");
+    // scalar value are the value which are single e.g. floats,int,bool,char etc
+    // Tuples
+    let tup: (i32, f64, u8) = (200, 7.9, 1);
+    let (x, y, z) = tup;
+    println!("The value of y is: {y}");
+    println!("The value of x is: {x}");
+    println!("The value of z is: {z}");
 }
