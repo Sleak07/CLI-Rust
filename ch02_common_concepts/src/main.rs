@@ -20,4 +20,16 @@ fn main() {
     println!("The value of y is: {y}");
     println!("The value of x is: {x}");
     println!("The value of z is: {z}");
+
+    //Arrays
+    let arr: [i32; 5] = [1, 2, 3, 4, 5];
+    let first = arr[2];
+    let third = arr[3];
+    println!("{first},{third} are pieces");
+
+    blue_batch();
+}
+
+fn blue_batch() {
+    println!("It's a blue function")
 }
