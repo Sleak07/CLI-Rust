@@ -27,9 +27,10 @@ fn main() {
     let third = arr[3];
     println!("{first},{third} are pieces");
 
-    blue_batch();
+    blue_batch(8);
 }
 
-fn blue_batch() {
-    println!("It's a blue function")
+// parameters
+fn blue_batch(x: i32) {
+    println!("The value of x is {x}");
 }
